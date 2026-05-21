@@ -1,6 +1,6 @@
-# Week 2 — Deployment & CI/CD
+# Week 2: Deployment and CI/CD
 
-AIPI-561 Operationalizing AI — Jaideep Aher
+AIPI-561 Operationalizing AI | Jaideep Aher
 
 ## Live API
 
@@ -24,11 +24,11 @@ curl "http://34.172.193.143/api/heatmap?date=2024-01-15&hour=14&dow=1"
 ```
 
 ## Structure
-- `week2/starter/` — Dockerfile, Kubernetes manifests, CI/CD workflows
-- `.github/workflows/` — GitHub Actions CI and CD pipelines
-- `docs/design_report.docx` — Operational design decisions (2-page report)
-- `docs/architecture_diagram.svg` — System architecture diagram
-- `docs/images/` — NYC taxi zone maps
+- `week2/starter/`: Dockerfile, Kubernetes manifests, CI/CD workflows
+- `.github/workflows/`: GitHub Actions CI and CD pipelines
+- `docs/design_report.docx`: Operational design decisions (2-page report)
+- `docs/architecture_diagram.svg`: System architecture diagram
+- `docs/images/`: NYC taxi zone maps
 
 ## GCP Project
 - **Project ID:** `ops-ai-jaideep`
