@@ -1,0 +1,26 @@
+# Kubernetes Service: expose the Deployment to external traffic
+# LoadBalancer provisions a GCP L4 load balancer with a public IP
+# Port 80 (external) maps to 8000 (container) so callers use standard HTTP port
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: demand-api
+  labels:
+    app: demand-api
+
+spec:
+  # LoadBalancer allocates an external IP from GCP and routes traffic to pods
+  type: LoadBalancer
+
+  # Must match the pod labels in deployment.yaml
+  selector:
+    app: demand-api
+
+  ports:
+  - name: http
+    # External port clients call (standard HTTP)
+    port: 80
+    # Internal port uvicorn listens on inside the container
+    targetPort: 8000
+    protocol: TCP
